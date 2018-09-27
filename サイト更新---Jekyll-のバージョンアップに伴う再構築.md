@@ -9,3 +9,8 @@ _layouts/
 非対応の twitter bootstrap が使われている様なエラー通知が来たので、  
 assets/  
 も削除します。
+
+tags.html, categories.html が作られていて JB を読み込む様になっていたので、　　
+JB を使わない形に手直し。
+
+参考[3 Simple Steps To Setup Jekyll Categories And Tags](https://blog.webjeda.com/jekyll-categories/)
