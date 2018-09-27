@@ -14,3 +14,7 @@ tags.html, categories.html が作られていて JB を読み込む様になっ�
 JB を使わない形に手直し。
 
 参考[3 Simple Steps To Setup Jekyll Categories And Tags](https://blog.webjeda.com/jekyll-categories/)
+
+postやカテゴリーのループ処理は、  
+[Displaying an index of postsPermalink](https://jekyllrb.com/docs/posts/#displaying-an-index-of-posts)
+ここを参考にしました。
