@@ -18,3 +18,11 @@ JB を使わない形に手直し。
 postやカテゴリーのループ処理は、  
 [Displaying an index of postsPermalink](https://jekyllrb.com/docs/posts/#displaying-an-index-of-posts)
 ここを参考にしました。
+
+## postを追加しようとしてハマった。
+[Jekyll の最新post が表示されない](https://amasuda.xyz/post/2017-10-18-jekyll-not-show-post/)
+MDファイルのヘッダ部分に 
+```
+date: 2018-10-12 10:48:00 +0900
+```
+として生成されました。
